@@ -4,7 +4,7 @@ description: Quentin Petitjean, research scientist at INRAE in Avignon, France.
 ---
 
 ::: {.profile-intro}
-![Quentin Petitjean outdoors.](assets/IMG_0143.JPG){fig-alt="Quentin Petitjean outdoors"}
+![Quentin Petitjean.](assets/IMG_0143.JPG){fig-alt="Quentin Petitjean"}
 
 ::: {}
 I am a research scientist at [INRAE](https://www.inrae.fr/), in [the Bees & Environment research unit](https://eng-abeilles-et-environnement.paca.hub.inrae.fr/) in Avignon, France. I study how environmental stressors, especially contaminants affect organisms, and how variation among individuals and populations shapes their responses.

@@ -132,3 +132,6 @@ body.quarto-dark .review-series-data { color:#c2a6ed; }
 .review-table th,.review-table td { padding:.55rem .75rem; text-align:right; border-bottom:1px solid var(--site-rule); }
 .review-table th:first-child { text-align:left; }
 @media print { .review-chart { min-width:0; } }
+
+/* CV keywords: three entries in each of two columns. */
+.cv-keywords { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); grid-template-rows:repeat(3,auto); grid-auto-flow:column; gap:.3rem 2rem; list-style:none; padding:0; margin:1rem 0; }

@@ -12,3 +12,15 @@ __pycache__/
 Recap_reviews-QP.xlsx
 ~$Recap_reviews-QP.xlsx
 .Rproj.user/
+
+# Local translation notes and R command history
+/TRANSLATIONS.md
+.Rhistory
+.RData
+.Ruserdata
+.Renviron
+
+# OS caches and temporary Excel files
+Thumbs.db
+.DS_Store
+~$*.xlsx

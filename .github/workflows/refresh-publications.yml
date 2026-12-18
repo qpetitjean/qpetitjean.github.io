@@ -7,7 +7,22 @@ permissions:
   contents: write
   pull-requests: write
 jobs:
+  calendar:
+    runs-on: ubuntu-latest
+    permissions: {}
+    outputs:
+      due: ${{ steps.check.outputs.due }}
+    steps:
+      - id: check
+        name: Allow manual runs and the first Monday of each month
+        shell: bash
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == "workflow_dispatch" || "$(date -u +%d)" < "08" ]]; then
+            echo "due=true" >> "$GITHUB_OUTPUT"
+          fi
   refresh:
+    needs: calendar
+    if: needs.calendar.outputs.due == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -21,7 +36,11 @@ jobs:
       - run: python -m unittest discover -s tests -v
       - run: quarto render
       - run: python scripts/check_site.py
+      - name: Compare bibliographic records with the checked-out revision
+        id: bibliography
+        run: python scripts/check_bibliography.py
       - name: Propose bibliography updates
+        if: steps.bibliography.outputs.changed == 'true'
         uses: peter-evans/create-pull-request@v7
         with:
           branch: automation/publication-metadata

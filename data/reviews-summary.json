@@ -1,5 +1,5 @@
 {
-  "updated": "2026-09-30",
+  "updated": "2026-12-18",
   "journals": [
     {
       "journal": "Ecology Letters",
@@ -28,6 +28,13 @@
       "article": 3,
       "data": 0,
       "total": 3
+    },
+    {
+      "journal": "Apidologie",
+      "url": "https://link.springer.com/journal/13592",
+      "article": 2,
+      "data": 0,
+      "total": 2
     },
     {
       "journal": "Aquatic Ecology",
@@ -70,13 +77,6 @@
       "article": 2,
       "data": 0,
       "total": 2
-    },
-    {
-      "journal": "Apidologie",
-      "url": "https://link.springer.com/journal/13592",
-      "article": 1,
-      "data": 0,
-      "total": 1
     },
     {
       "journal": "Front. Fish Sci. - Fish Ecology",
@@ -146,14 +146,14 @@
     },
     {
       "year": 2026,
-      "article": 5,
+      "article": 6,
       "data": 2,
-      "total": 7
+      "total": 8
     }
   ],
   "totals": {
-    "article": 29,
+    "article": 30,
     "data": 17,
-    "total": 46
+    "total": 47
   }
 }

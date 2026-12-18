@@ -13,6 +13,7 @@ toc: true
 <div><br></div>
 <p class="plain-text">
    Nationalities<br/>
+   French & Swiss
    </p> 
 
 <p class="plain-text">
@@ -23,20 +24,14 @@ toc: true
 
 ## Keywords
 
-
-  
-    
-   Evolutionary-ecotoxicology <br/>
-   Eco-physiology <br/>
-   Ecology
-
-    
-   Multiple stressors <br/>
-   Behavior <br/>
-   Intraspecific variability
-
-  
-
+<ul class="cv-keywords">
+  <li>Evolutionary ecotoxicology</li>
+  <li>Ecophysiology</li>
+  <li>Ecology</li>
+  <li>Multiple stressors</li>
+  <li>Behavior</li>
+  <li>Intraspecific variability</li>
+</ul>
 
 ***
 
@@ -296,7 +291,7 @@ For more information, see the <a href='/publications.html'>Publication section</
   
 
   <p class="detailed-text">
-  Grant programme supported by the SETAC Europe reinvestment fund and Syngenta to help student members participating to the <a href='https://helsinki.setac.org/welcome/'>SETAC Europe 29<sup>th</sup> meeting</a> meeting (Up to maximum 250€, Travel costs only, visa and accommodation are not included).
+  Grant programme supported by the SETAC Europe reinvestment fund and Syngenta to help student members participating to the <a href='https://helsinki.setac.org/welcome/'>SETAC Europe 29<sup>th</sup> meeting</a>.
 </p>
 </details>
 <p class="plain-text">
@@ -380,13 +375,5 @@ As Co-organizer, chairman (Ecotoxicology & Ecophysiology session), and financial
 ### Editorial duties
    Data editor at <a href='https://onlinelibrary.wiley.com/journal/14610248'>Ecology Letters (since June 2023)</a> <br/>
    Review editor at <a href='https://www.frontiersin.org/'>Frontiers in Fish Science (since Aug. 2023)</a> <br/>
-
-***
-
-## Hobbies
-<p class="plain-text">
-   Hiking/fishing: Fauna and flora watching and photography <br/>
-   Sports: Basket ball, running <br/>
-   Travel: Cultural and naturalist trip (Western Europe, China, Sri Lanka, Malaysia, Nicaragua)</p>
 
 :::
